@@ -61,7 +61,7 @@
 #### 수치 적분 방법
 
 차량 동역학 상태 변수(차속, 횡속도, 요레이트)의 시간 적분에는 두 가지 방법을 지원합니다.
-`VehicleDynamicsCAN.ino` 상단의 `#define USE_RK4` 값(0 또는 1)으로 선택합니다.
+`SimpleVehicleArduino.ino` 상단의 `#define USE_RK4` 값(0 또는 1)으로 선택합니다.
 
 ##### Variable-step 전향 오일러 (USE_RK4 = 0)
 
@@ -158,7 +158,7 @@ x(t+dt) = x(t) + (dt/6)·(k1 + 2k2 + 2k3 + k4)
 | 하드스탑 임계 속도 | 6 | km/h |
 | 하드스탑 시상수 | 0.5 | s |
 
-> 파라미터는 `VehicleDynamicsCAN.ino` 상단의 `// Vehicle parameters` 섹션에서 자유롭게 수정할 수 있습니다.
+> 파라미터는 `SimpleVehicleArduino.ino` 상단의 `// Vehicle parameters` 섹션에서 자유롭게 수정할 수 있습니다.
 
 ---
 
@@ -261,7 +261,7 @@ The joystick provides throttle, brake, and steering commands. On every loop iter
 
 #### Numerical Integration Methods
 
-The integration method for vehicle body and lateral states is selected at compile time via `#define USE_RK4` at the top of `VehicleDynamicsCAN.ino`.
+The integration method for vehicle body and lateral states is selected at compile time via `#define USE_RK4` at the top of `SimpleVehicleArduino.ino`.
 
 ##### Variable-step Forward Euler (USE_RK4 = 0)
 
@@ -358,7 +358,7 @@ x(t+dt) = x(t) + (dt/6)·(k1 + 2k2 + 2k3 + k4)
 | Hard-stop threshold | 6 | km/h |
 | Hard-stop time constant | 0.5 | s |
 
-> All parameters are defined at the top of `VehicleDynamicsCAN.ino` under the `// Vehicle parameters` section.
+> All parameters are defined at the top of `SimpleVehicleArduino.ino` under the `// Vehicle parameters` section.
 
 ---
 

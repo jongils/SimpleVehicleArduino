@@ -1,5 +1,5 @@
 /*
- * VehicleDynamicsCAN.ino
+ * SimpleVehicleArduino.ino
  *
  * Hardware:
  *   Arduino Uno
